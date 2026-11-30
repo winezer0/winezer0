@@ -7,9 +7,13 @@
 ## Featured projects
 
 - [XSAST-Python](https://github.com/winezer0/XSAST-Python) — 多语言、轻量的代码审计工具。
+- [passive-scan-client-plus](https://github.com/winezer0/passive-scan-client-plus) — 持续维护的 Burp Suite 被动扫描插件。
 - [cdninfo](https://github.com/winezer0/cdninfo) — 从 EDNS、ASN、CNAME 等维度分析 CDN 信息。
 - [APIFinderPlus](https://github.com/winezer0/APIFinderPlus) — API 挖掘与 URI 检查工具。
 - [XiaYue_Pro](https://github.com/winezer0/XiaYue_Pro) — Burp Suite 越权检测插件。
+- [dynascan-python](https://github.com/winezer0/dynascan-python) — 支持动态字典渲染与结果判断的备份文件扫描器。
+- [whatweb-plus](https://github.com/winezer0/whatweb-plus) — WhatWeb 增强版，包含 8000+ 插件。
+- [PrivacyCheckGo](https://github.com/winezer0/PrivacyCheckGo) — Go 语言隐私检查工具。
 - [ipinfo](https://github.com/winezer0/ipinfo) — 面向多种数据库类型的 IP 定位信息解析库。
 - [decipher](https://github.com/winezer0/decipher) — Hash 碰撞、编码与解密猜测工具。
 
