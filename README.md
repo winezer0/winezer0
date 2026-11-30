@@ -27,7 +27,11 @@
 ## Latest releases
 
 <!-- LATEST_RELEASES:START -->
-- [downutils v0.1.3](https://github.com/winezer0/downutils/releases/tag/v0.1.3) · 2026-11-06
+- [netgap v0.3.0](https://github.com/winezer0/netgap/releases/tag/v0.3.0) · 2026-11-25
+- [opensca v3.0.17](https://github.com/winezer0/opensca/releases/tag/v3.0.17) · 2026-11-24
+- [murphysec v3.20.18](https://github.com/winezer0/murphysec/releases/tag/v3.20.18) · 2026-11-24
+- [okserver v0.0.4](https://github.com/winezer0/okserver/releases/tag/v0.0.4) · 2026-11-20
+- [slogs v0.1.4](https://github.com/winezer0/slogs/releases/tag/v0.1.4) · 2026-11-18
 <!-- LATEST_RELEASES:END -->
 
 ---
