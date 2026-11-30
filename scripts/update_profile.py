@@ -8,7 +8,7 @@ import os
 import re
 import urllib.error
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import datetime
 from pathlib import Path
 
 
@@ -19,8 +19,8 @@ PROJECT_START = "<!-- RECENT_PROJECTS:START -->"
 PROJECT_END = "<!-- RECENT_PROJECTS:END -->"
 RELEASE_START = "<!-- LATEST_RELEASES:START -->"
 RELEASE_END = "<!-- LATEST_RELEASES:END -->"
-MAX_PROJECTS = 5
-MAX_RELEASES = 5
+MAX_PROJECTS = 10
+MAX_RELEASES = 10
 
 
 def api_get(path: str) -> object:
@@ -45,8 +45,6 @@ def markdown_text(value: str) -> str:
 
 def list_projects() -> list[dict[str, object]]:
     """Return recently pushed, non-fork repositories."""
-    now = datetime.now(timezone.utc)
-    cutoff = now - timedelta(days=90)
     repos: list[dict[str, object]] = []
     for page in range(1, 4):
         payload = api_get(
@@ -61,7 +59,6 @@ def list_projects() -> list[dict[str, object]]:
                 or repo.get("archived")
                 or repo.get("name", "").lower() == OWNER.lower()
                 or not pushed_at
-                or datetime.fromisoformat(pushed_at.replace("Z", "+00:00")) < cutoff
             ):
                 continue
             repos.append(repo)
@@ -88,10 +85,9 @@ def render_projects(repos: list[dict[str, object]]) -> str:
 
 
 def list_releases(repos: list[dict[str, object]]) -> list[dict[str, object]]:
-    """Collect recent releases from recently active owned repositories."""
-    cutoff = datetime.now(timezone.utc) - timedelta(days=365)
+    """Collect the latest releases across owned repositories."""
     releases = []
-    for repo in repos[:20]:
+    for repo in repos:
         name = str(repo["name"])
         try:
             release = api_get(f"/repos/{OWNER}/{name}/releases/latest")
@@ -104,8 +100,7 @@ def list_releases(repos: list[dict[str, object]]) -> list[dict[str, object]]:
         published = datetime.fromisoformat(
             str(release["published_at"]).replace("Z", "+00:00")
         )
-        if published >= cutoff:
-            releases.append((published, name, release))
+        releases.append((published, name, release))
     releases.sort(key=lambda item: item[0], reverse=True)
     return [item[2] | {"_repo": item[1]} for item in releases[:MAX_RELEASES]]
 
