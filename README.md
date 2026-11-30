@@ -40,8 +40,8 @@
 - [downutils v0.1.3](https://github.com/winezer0/downutils/releases/tag/v0.1.3) · 2026-11-06
 - [trivydb-api v0.0.1](https://github.com/winezer0/trivydb-api/releases/tag/v0.0.1) · 2026-11-04
 - [cdninfo v0.7.0](https://github.com/winezer0/cdninfo/releases/tag/v0.7.0) · 2026-10-28
-- [paseo-notifier v0.1.6](https://github.com/winezer0/paseo-notifier/releases/tag/v0.1.6) · 2026-10-21
-- [ipinfo v0.0.3](https://github.com/winezer0/ipinfo/releases/tag/v0.0.3) · 2026-09-10
+- [decipher v0.3.0](https://github.com/winezer0/decipher/releases/tag/v0.3.0) · 2026-10-25
+- [syncgo v0.1.1](https://github.com/winezer0/syncgo/releases/tag/v0.1.1) · 2026-10-22
 <!-- LATEST_RELEASES:END -->
 
 ---
