@@ -8,7 +8,10 @@
 
 - [XSAST-Python](https://github.com/winezer0/XSAST-Python) — 多语言、轻量的代码审计工具。
 - [cdninfo](https://github.com/winezer0/cdninfo) — 从 EDNS、ASN、CNAME 等维度分析 CDN 信息。
+- [APIFinderPlus](https://github.com/winezer0/APIFinderPlus) — API 挖掘与 URI 检查工具。
+- [XiaYue_Pro](https://github.com/winezer0/XiaYue_Pro) — Burp Suite 越权检测插件。
 - [ipinfo](https://github.com/winezer0/ipinfo) — 面向多种数据库类型的 IP 定位信息解析库。
+- [decipher](https://github.com/winezer0/decipher) — Hash 碰撞、编码与解密猜测工具。
 
 ## Focus areas
 
