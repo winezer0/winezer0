@@ -24,11 +24,11 @@
 ## Recently updated projects
 
 <!-- RECENT_PROJECTS:START -->
+- [vulndemo](https://github.com/winezer0/vulndemo) — 暂无项目简介 · HTML · 更新于 2026-12-05
 - [thirdtools](https://github.com/winezer0/thirdtools) — sometools · 更新于 2026-12-01
 - [ipinfo](https://github.com/winezer0/ipinfo) — ipinfo 一个支持多种数据库类型的IP定位信息解析库 · Go · 更新于 2026-12-01
 - [opensca](https://github.com/winezer0/opensca) — Latest default-branch snapshot of XmirrorSecurity/OpenSCA-cli · Go · 更新于 2026-12-01
 - [murphysec](https://github.com/winezer0/murphysec) — Latest default-branch snapshot of murphysecurity/murphysec · Go · 更新于 2026-12-01
-- [vulndemo](https://github.com/winezer0/vulndemo) — 暂无项目简介 · HTML · 更新于 2026-12-01
 - [gitops](https://github.com/winezer0/gitops) — golang git operation tool library · Go · 更新于 2026-11-30
 - [basecrawler](https://github.com/winezer0/basecrawler) — url crawler for go · Go · 更新于 2026-11-30
 - [browcrawler](https://github.com/winezer0/browcrawler) — 暂无项目简介 · Go · 更新于 2026-11-30
