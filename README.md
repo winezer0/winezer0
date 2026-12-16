@@ -24,9 +24,9 @@
 ## Recently updated projects
 
 <!-- RECENT_PROJECTS:START -->
-- [murphysec](https://github.com/winezer0/murphysec) — Latest default-branch snapshot of murphysecurity/murphysec · Go · 更新于 2026-12-12
-- [opensca](https://github.com/winezer0/opensca) — Latest default-branch snapshot of XmirrorSecurity/OpenSCA-cli · Go · 更新于 2026-12-12
-- [gitops](https://github.com/winezer0/gitops) — golang git operation tool library · Go · 更新于 2026-12-12
+- [gitops](https://github.com/winezer0/gitops) — golang git operation tool library · Go · 更新于 2026-12-16
+- [opensca](https://github.com/winezer0/opensca) — Latest default-branch snapshot of XmirrorSecurity/OpenSCA-cli · Go · 更新于 2026-12-15
+- [murphysec](https://github.com/winezer0/murphysec) — Latest default-branch snapshot of murphysecurity/murphysec · Go · 更新于 2026-12-15
 - [vulndemo](https://github.com/winezer0/vulndemo) — 暂无项目简介 · HTML · 更新于 2026-12-12
 - [thirdtools](https://github.com/winezer0/thirdtools) — sometools · 更新于 2026-12-01
 - [ipinfo](https://github.com/winezer0/ipinfo) — ipinfo 一个支持多种数据库类型的IP定位信息解析库 · Go · 更新于 2026-12-01
@@ -39,8 +39,9 @@
 ## Latest releases
 
 <!-- LATEST_RELEASES:START -->
-- [murphysec v3.21.6](https://github.com/winezer0/murphysec/releases/tag/v3.21.6) · 2026-12-12
-- [opensca v3.1.5](https://github.com/winezer0/opensca/releases/tag/v3.1.5) · 2026-12-11
+- [gitops v0.0.14](https://github.com/winezer0/gitops/releases/tag/v0.0.14) · 2026-12-15
+- [murphysec v3.21.7](https://github.com/winezer0/murphysec/releases/tag/v3.21.7) · 2026-12-12
+- [opensca v3.1.6](https://github.com/winezer0/opensca/releases/tag/v3.1.6) · 2026-12-12
 - [thirdtools v0.0.1](https://github.com/winezer0/thirdtools/releases/tag/v0.0.1) · 2026-12-01
 - [netgap v0.3.0](https://github.com/winezer0/netgap/releases/tag/v0.3.0) · 2026-11-25
 - [okserver v0.0.4](https://github.com/winezer0/okserver/releases/tag/v0.0.4) · 2026-11-20
@@ -48,7 +49,6 @@
 - [downutils v0.1.3](https://github.com/winezer0/downutils/releases/tag/v0.1.3) · 2026-11-06
 - [trivydb-api v0.0.1](https://github.com/winezer0/trivydb-api/releases/tag/v0.0.1) · 2026-11-04
 - [cdninfo v0.7.0](https://github.com/winezer0/cdninfo/releases/tag/v0.7.0) · 2026-10-28
-- [decipher v0.3.0](https://github.com/winezer0/decipher/releases/tag/v0.3.0) · 2026-10-25
 <!-- LATEST_RELEASES:END -->
 
 ---
