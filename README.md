@@ -24,31 +24,31 @@
 ## Recently updated projects
 
 <!-- RECENT_PROJECTS:START -->
-- [gitops](https://github.com/winezer0/gitops) — golang git operation tool library · Go · 更新于 2026-12-16
-- [opensca](https://github.com/winezer0/opensca) — Latest default-branch snapshot of XmirrorSecurity/OpenSCA-cli · Go · 更新于 2026-12-15
-- [murphysec](https://github.com/winezer0/murphysec) — Latest default-branch snapshot of murphysecurity/murphysec · Go · 更新于 2026-12-15
-- [vulndemo](https://github.com/winezer0/vulndemo) — 暂无项目简介 · HTML · 更新于 2026-12-12
+- [downutils](https://github.com/winezer0/downutils) — 实现根据配置文件自动下载程序 · Go · 更新于 2026-12-22
+- [vulndemo](https://github.com/winezer0/vulndemo) — 暂无项目简介 · HTML · 更新于 2026-12-22
+- [murphysec](https://github.com/winezer0/murphysec) — Latest default-branch snapshot of murphysecurity/murphysec · Go · 更新于 2026-12-21
+- [opensca](https://github.com/winezer0/opensca) — Latest default-branch snapshot of XmirrorSecurity/OpenSCA-cli · Go · 更新于 2026-12-21
+- [scago](https://github.com/winezer0/scago) — Shared Go dependency metadata cache for SCA engines · Go · 更新于 2026-12-21
+- [gitops](https://github.com/winezer0/gitops) — golang git operation tool library · Go · 更新于 2026-12-18
+- [processkit](https://github.com/winezer0/processkit) — processkit · Go · 更新于 2026-12-18
 - [thirdtools](https://github.com/winezer0/thirdtools) — sometools · 更新于 2026-12-01
 - [ipinfo](https://github.com/winezer0/ipinfo) — ipinfo 一个支持多种数据库类型的IP定位信息解析库 · Go · 更新于 2026-12-01
 - [basecrawler](https://github.com/winezer0/basecrawler) — url crawler for go · Go · 更新于 2026-11-30
-- [browcrawler](https://github.com/winezer0/browcrawler) — 暂无项目简介 · Go · 更新于 2026-11-30
-- [processkit](https://github.com/winezer0/processkit) — processkit · Go · 更新于 2026-11-30
-- [downutils](https://github.com/winezer0/downutils) — 实现根据配置文件自动下载程序 · Go · 更新于 2026-11-29
 <!-- RECENT_PROJECTS:END -->
 
 ## Latest releases
 
 <!-- LATEST_RELEASES:START -->
-- [gitops v0.0.14](https://github.com/winezer0/gitops/releases/tag/v0.0.14) · 2026-12-15
-- [murphysec v3.21.7](https://github.com/winezer0/murphysec/releases/tag/v3.21.7) · 2026-12-12
-- [opensca v3.1.6](https://github.com/winezer0/opensca/releases/tag/v3.1.6) · 2026-12-12
+- [downutils v0.1.6](https://github.com/winezer0/downutils/releases/tag/v0.1.6) · 2026-12-22
+- [murphysec v3.22.8](https://github.com/winezer0/murphysec/releases/tag/v3.22.8) · 2026-12-21
+- [opensca v3.1.16](https://github.com/winezer0/opensca/releases/tag/v3.1.16) · 2026-12-21
+- [scago v0.1.0](https://github.com/winezer0/scago/releases/tag/v0.1.0) · 2026-12-21
+- [gitops v0.1.2](https://github.com/winezer0/gitops/releases/tag/v0.1.2) · 2026-12-17
 - [thirdtools v0.0.1](https://github.com/winezer0/thirdtools/releases/tag/v0.0.1) · 2026-12-01
 - [netgap v0.3.0](https://github.com/winezer0/netgap/releases/tag/v0.3.0) · 2026-11-25
 - [okserver v0.0.4](https://github.com/winezer0/okserver/releases/tag/v0.0.4) · 2026-11-20
 - [slogs v0.1.4](https://github.com/winezer0/slogs/releases/tag/v0.1.4) · 2026-11-18
-- [downutils v0.1.3](https://github.com/winezer0/downutils/releases/tag/v0.1.3) · 2026-11-06
 - [trivydb-api v0.0.1](https://github.com/winezer0/trivydb-api/releases/tag/v0.0.1) · 2026-11-04
-- [cdninfo v0.7.0](https://github.com/winezer0/cdninfo/releases/tag/v0.7.0) · 2026-10-28
 <!-- LATEST_RELEASES:END -->
 
 ---
