@@ -24,26 +24,26 @@
 ## Recently updated projects
 
 <!-- RECENT_PROJECTS:START -->
-- [downutils](https://github.com/winezer0/downutils) — 实现根据配置文件自动下载程序 · Go · 更新于 2026-12-22
-- [vulndemo](https://github.com/winezer0/vulndemo) — 暂无项目简介 · HTML · 更新于 2026-12-22
-- [murphysec](https://github.com/winezer0/murphysec) — Latest default-branch snapshot of murphysecurity/murphysec · Go · 更新于 2026-12-21
-- [opensca](https://github.com/winezer0/opensca) — Latest default-branch snapshot of XmirrorSecurity/OpenSCA-cli · Go · 更新于 2026-12-21
-- [scago](https://github.com/winezer0/scago) — Shared Go dependency metadata cache for SCA engines · Go · 更新于 2026-12-21
-- [gitops](https://github.com/winezer0/gitops) — golang git operation tool library · Go · 更新于 2026-12-18
-- [processkit](https://github.com/winezer0/processkit) — processkit · Go · 更新于 2026-12-18
-- [thirdtools](https://github.com/winezer0/thirdtools) — sometools · 更新于 2026-12-01
-- [ipinfo](https://github.com/winezer0/ipinfo) — ipinfo 一个支持多种数据库类型的IP定位信息解析库 · Go · 更新于 2026-12-01
-- [basecrawler](https://github.com/winezer0/basecrawler) — url crawler for go · Go · 更新于 2026-11-30
+- [opensca](https://github.com/winezer0/opensca) — Latest default-branch snapshot of XmirrorSecurity/OpenSCA-cli · Go · 更新于 2026-12-29
+- [murphysec](https://github.com/winezer0/murphysec) — Latest default-branch snapshot of murphysecurity/murphysec · Go · 更新于 2026-12-29
+- [scago](https://github.com/winezer0/scago) — Shared Go dependency metadata cache for SCA engines · Go · 更新于 2026-12-29
+- [gitops](https://github.com/winezer0/gitops) — golang git operation tool library · Go · 更新于 2026-12-28
+- [syncgo](https://github.com/winezer0/syncgo) — syncgo 跨平台增量文件同步工具 · Go · 更新于 2026-12-24
+- [thirdtools](https://github.com/winezer0/thirdtools) — sometools · 更新于 2026-12-24
+- [zaplogs](https://github.com/winezer0/zaplogs) — zaplogs utils · Go · 更新于 2026-12-24
+- [slogs](https://github.com/winezer0/slogs) — more complete slogs package · Go · 更新于 2026-12-24
+- [pwcrack-hash-deprecated](https://github.com/winezer0/pwcrack-hash-deprecated) — pwcrack-plus · Ruby · 更新于 2026-12-24
+- [osslist](https://github.com/winezer0/osslist) — oss list sources · Go · 更新于 2026-12-24
 <!-- RECENT_PROJECTS:END -->
 
 ## Latest releases
 
 <!-- LATEST_RELEASES:START -->
+- [opensca v3.1.31](https://github.com/winezer0/opensca/releases/tag/v3.1.31) · 2026-12-29
+- [murphysec v3.22.25](https://github.com/winezer0/murphysec/releases/tag/v3.22.25) · 2026-12-29
+- [scago v0.1.8](https://github.com/winezer0/scago/releases/tag/v0.1.8) · 2026-12-28
+- [gitops v0.2.2](https://github.com/winezer0/gitops/releases/tag/v0.2.2) · 2026-12-23
 - [downutils v0.1.6](https://github.com/winezer0/downutils/releases/tag/v0.1.6) · 2026-12-22
-- [murphysec v3.22.8](https://github.com/winezer0/murphysec/releases/tag/v3.22.8) · 2026-12-21
-- [opensca v3.1.16](https://github.com/winezer0/opensca/releases/tag/v3.1.16) · 2026-12-21
-- [scago v0.1.0](https://github.com/winezer0/scago/releases/tag/v0.1.0) · 2026-12-21
-- [gitops v0.1.2](https://github.com/winezer0/gitops/releases/tag/v0.1.2) · 2026-12-17
 - [thirdtools v0.0.1](https://github.com/winezer0/thirdtools/releases/tag/v0.0.1) · 2026-12-01
 - [netgap v0.3.0](https://github.com/winezer0/netgap/releases/tag/v0.3.0) · 2026-11-25
 - [okserver v0.0.4](https://github.com/winezer0/okserver/releases/tag/v0.0.4) · 2026-11-20
